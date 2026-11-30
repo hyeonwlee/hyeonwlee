@@ -24,4 +24,4 @@ Spring Boot·Python 기반 웹 프로젝트와 C 기반 시스템 프로그래�
 | **Pintos 운영체제** · 교과목 · 진행 중 | C로 스레드, 사용자 프로그램 실행, 가상 메모리 등 운영체제 구성 요소를 다루는 프로젝트 수행 중 |
 | **Linux 시스템 프로그래밍** · 교과목 · 2026 | C 기반 Linux Shell, 주식 서버, 동적 메모리 할당기 구현 |
 
-그 외: [Maze Plus](https://github.com/hyeonwlee/maze-plus) (C++ 미로 생성·탐색) · [Django Board](https://github.com/hyeonwlee/django-board) (게시판 웹) · [Spring Boot 블로그 백엔드](https://github.com/cnu-beginner-decided-yet/backend) (팀 프로젝트)
+그 외: [Maze Plus](https://github.com/hyeonwlee/maze-plus) (C++ 미로 생성·탐색) · [Django Board](https://github.com/hyeonwlee/django-board) (게시판 웹) · [Flutter Starbucks Clone](https://github.com/hyeonwlee/flutter-starbucks-clone) (Flutter 모바일 앱 클론 코딩) · [Spring Boot 블로그 백엔드](https://github.com/cnu-beginner-decided-yet/backend) (팀 프로젝트)
